@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy>=2.0,<2.1
+pymysql
+passlib[bcrypt]
+bcrypt
+PyJWT>=2.8
+python-multipart
+python-dotenv
+pydantic
+email-validator
