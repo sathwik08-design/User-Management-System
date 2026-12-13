@@ -228,7 +228,7 @@ The backend was tested with Postman, and the full UI flow was tested in the brow
 - [x] Profile PUT
 - [x] Profile GET after update shows the new values
 
-Screenshots of these tests and of the MySQL tables are in the `screenshots/` folder.
+Screenshots of these tests and of the MySQL tables are in the `screenshots` folder.
 
 <!-- To show screenshots here, add lines like:
 ![Dashboard](screenshots/dashboard.png)
