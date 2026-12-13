@@ -1,10 +1,12 @@
 import logging
 from contextlib import asynccontextmanager
+from pathlib import Path
 
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
+from fastapi.staticfiles import StaticFiles
 from sqlalchemy.exc import SQLAlchemyError
 
 from app.database import init_db
@@ -12,6 +14,7 @@ from app.routes import auth, dashboard, profile
 from app.schemas import format_errors
 
 logger = logging.getLogger("app")
+UPLOAD_DIR = Path(__file__).resolve().parents[1] / "uploads"
 
 
 @asynccontextmanager
@@ -37,6 +40,9 @@ app.add_middleware(
 app.include_router(auth.router, prefix="/api")
 app.include_router(dashboard.router, prefix="/api")
 app.include_router(profile.router, prefix="/api")
+
+UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
+app.mount("/uploads", StaticFiles(directory=UPLOAD_DIR), name="uploads")
 
 
 @app.exception_handler(RequestValidationError)

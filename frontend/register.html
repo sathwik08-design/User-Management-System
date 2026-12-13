@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="card form-card">
+      <h1>Register</h1>
+      <p id="message" class="message" hidden></p>
+      <form id="register-form">
+        <h2>Account</h2>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required autocomplete="email">
+
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" required autocomplete="username">
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" required autocomplete="new-password">
+
+        <h2>Personal</h2>
+        <label for="full_name">Full name</label>
+        <input id="full_name" name="full_name" type="text" required autocomplete="name">
+
+        <label for="date_of_birth">Date of birth</label>
+        <input id="date_of_birth" name="date_of_birth" type="date">
+
+        <label for="gender">Gender</label>
+        <select id="gender" name="gender">
+          <option value=""></option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <h2>Contact</h2>
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" required autocomplete="tel">
+
+        <label for="address">Address</label>
+        <textarea id="address" name="address"></textarea>
+
+        <h2>Education</h2>
+        <label for="highest_qualification">Highest qualification</label>
+        <input id="highest_qualification" name="highest_qualification" type="text">
+
+        <label for="university">University</label>
+        <input id="university" name="university" type="text">
+
+        <label for="graduation_year">Graduation year</label>
+        <input id="graduation_year" name="graduation_year" type="number" min="1950" max="2100">
+
+        <h2>Professional</h2>
+        <label for="job_title">Job title</label>
+        <input id="job_title" name="job_title" type="text">
+
+        <label for="company_name">Company name</label>
+        <input id="company_name" name="company_name" type="text">
+
+        <label for="experience_years">Experience years</label>
+        <input id="experience_years" name="experience_years" type="number" min="0" max="60">
+
+        <h2>Photo</h2>
+        <label for="profile_photo">Profile photo</label>
+        <input id="profile_photo" name="profile_photo" type="file" accept=".jpg,.jpeg,.png">
+
+        <button id="submit-button" type="submit">Register</button>
+      </form>
+      <p><a href="login.html">Log in</a></p>
+    </section>
+  </main>
+  <script src="js/auth.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/register.js"></script>
+</body>
+</html>

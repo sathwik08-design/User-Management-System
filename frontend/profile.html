@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="navbar-brand" href="dashboard.html">User Management</a>
+    <nav class="navbar-links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="profile.html">Profile</a>
+      <button id="logout-button" type="button">Logout</button>
+    </nav>
+  </header>
+  <main class="page">
+    <p id="message" class="message" hidden></p>
+    <p id="loading">Loading...</p>
+    <section id="profile" class="card form-card" hidden>
+      <h1>Profile</h1>
+      <div class="profile-header">
+        <div id="avatar" class="avatar" hidden></div>
+        <img id="photo" class="avatar-photo" alt="" hidden>
+      </div>
+      <form id="profile-form">
+        <label for="full_name">Full name</label>
+        <input id="full_name" name="full_name" type="text" required autocomplete="name">
+
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" required autocomplete="tel">
+
+        <label for="address">Address</label>
+        <textarea id="address" name="address"></textarea>
+
+        <label for="date_of_birth">Date of birth</label>
+        <input id="date_of_birth" name="date_of_birth" type="date">
+
+        <label for="gender">Gender</label>
+        <select id="gender" name="gender">
+          <option value=""></option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <label for="highest_qualification">Highest qualification</label>
+        <input id="highest_qualification" name="highest_qualification" type="text">
+
+        <label for="university">University</label>
+        <input id="university" name="university" type="text">
+
+        <label for="graduation_year">Graduation year</label>
+        <input id="graduation_year" name="graduation_year" type="number">
+
+        <label for="job_title">Job title</label>
+        <input id="job_title" name="job_title" type="text">
+
+        <label for="company_name">Company name</label>
+        <input id="company_name" name="company_name" type="text">
+
+        <label for="experience_years">Experience years</label>
+        <input id="experience_years" name="experience_years" type="number">
+
+        <button id="submit-button" type="submit">Save</button>
+      </form>
+    </section>
+  </main>
+  <script src="js/auth.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

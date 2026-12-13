@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="navbar-brand" href="dashboard.html">User Management</a>
+    <nav class="navbar-links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="profile.html">Profile</a>
+      <button id="logout-button" type="button">Logout</button>
+    </nav>
+  </header>
+  <main class="page">
+    <p id="message" class="message error" hidden></p>
+    <p id="loading">Loading...</p>
+    <section id="dashboard" hidden>
+      <section class="card profile-header">
+        <div id="avatar" class="avatar" hidden></div>
+        <img id="photo" class="avatar-photo" alt="" hidden>
+        <div class="profile-meta">
+          <h1 id="full-name"></h1>
+          <p id="username"></p>
+          <p id="email"></p>
+        </div>
+      </section>
+      <div class="dashboard-grid">
+        <section class="card">
+          <h2>Personal</h2>
+          <p class="field-label">Date of birth</p>
+          <p id="date-of-birth" class="field-value"></p>
+          <p class="field-label">Gender</p>
+          <p id="gender" class="field-value"></p>
+        </section>
+        <section class="card">
+          <h2>Contact</h2>
+          <p class="field-label">Phone</p>
+          <p id="phone" class="field-value"></p>
+          <p class="field-label">Address</p>
+          <p id="address" class="field-value"></p>
+        </section>
+        <section class="card">
+          <h2>Education</h2>
+          <p class="field-label">Highest qualification</p>
+          <p id="highest-qualification" class="field-value"></p>
+          <p class="field-label">University</p>
+          <p id="university" class="field-value"></p>
+          <p class="field-label">Graduation year</p>
+          <p id="graduation-year" class="field-value"></p>
+        </section>
+        <section class="card">
+          <h2>Professional</h2>
+          <p class="field-label">Job title</p>
+          <p id="job-title" class="field-value"></p>
+          <p class="field-label">Company name</p>
+          <p id="company-name" class="field-value"></p>
+          <p class="field-label">Experience years</p>
+          <p id="experience-years" class="field-value"></p>
+        </section>
+        <section class="card">
+          <h2>Account</h2>
+          <p class="field-label">Member since</p>
+          <p id="created-at" class="field-value"></p>
+        </section>
+      </div>
+    </section>
+  </main>
+  <script src="js/auth.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
